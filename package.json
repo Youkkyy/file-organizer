@@ -1,0 +1,67 @@
+{
+  "name": "file-organizer",
+  "version": "1.1.0",
+  "description": "Application de tri de fichiers automatique",
+  "main": "src/main/main.cjs",
+  "author": {
+    "name": "Youky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Youkkyy/file-organizer.git"
+  },
+  "publish": null,
+  "scripts": {
+    "start": "electron .",
+    "dev": "cross-env NODE_ENV=development electron .",
+    "test": "node --test test/unit/",
+    "test:e2e": "node --test --test-concurrency=1 test/e2e/",
+    "build": "electron-builder --publish never",
+    "package-win": "electron-builder --win --x64 --publish never",
+    "release": "electron-builder --win --x64 --publish always",
+    "dist": "npm run package-win"
+  },
+  "build": {
+    "appId": "com.fileorganizer.app",
+    "productName": "FileOrganizer",
+    "copyright": "Copyright © 2025 Youky",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "./assets/favicon.ico",
+      "executableName": "FileOrganizer",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "runAfterFinish": true,
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "FileOrganizer",
+      "perMachine": true,
+      "allowElevation": true
+    },
+    "files": [
+      "src/**/*",
+      "assets/*",
+      "package.json"
+    ],
+    "publish": [
+      {
+        "provider": "github"
+      }
+    ]
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "playwright": "^1.66.0"
+  }
+}

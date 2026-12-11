@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T11:14:08.969Z",
+  "title": "Design System: Organiseur de Fichiers",
+  "extensions": {
+    "colorMeta": {
+      "paper-bg": {
+        "role": "neutral",
+        "displayName": "Papier crème / brun nuit",
+        "canonical": "light-dark(#f7f4ee, #181613)",
+        "tonalRamp": [
+          "oklch(15% 0.001 84.6)",
+          "oklch(26% 0.003 84.6)",
+          "oklch(37% 0.006 84.6)",
+          "oklch(48% 0.008 84.6)",
+          "oklch(59% 0.009 84.6)",
+          "oklch(70% 0.006 84.6)",
+          "oklch(82% 0.004 84.6)",
+          "oklch(95% 0.001 84.6)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "light-dark(#ffffff, #22201c)",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(26% 0.000 89.9)",
+          "oklch(37% 0.000 89.9)",
+          "oklch(48% 0.000 89.9)",
+          "oklch(59% 0.000 89.9)",
+          "oklch(70% 0.000 89.9)",
+          "oklch(82% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
+        ]
+      },
+      "surface-sunken": {
+        "role": "neutral",
+        "displayName": "Surface creusée",
+        "canonical": "light-dark(#fbf9f5, #1d1b18)",
+        "tonalRamp": [
+          "oklch(15% 0.001 84.6)",
+          "oklch(26% 0.002 84.6)",
+          "oklch(37% 0.004 84.6)",
+          "oklch(48% 0.005 84.6)",
+          "oklch(59% 0.006 84.6)",
+          "oklch(70% 0.004 84.6)",
+          "oklch(82% 0.003 84.6)",
+          "oklch(95% 0.001 84.6)"
+        ]
+      },
+      "surface-hover": {
+        "role": "neutral",
+        "displayName": "Surface survolée",
+        "canonical": "light-dark(#f1ede5, #2e2b26)",
+        "tonalRamp": [
+          "oklch(15% 0.001 84.6)",
+          "oklch(26% 0.005 84.6)",
+          "oklch(37% 0.008 84.6)",
+          "oklch(48% 0.011 84.6)",
+          "oklch(59% 0.012 84.6)",
+          "oklch(70% 0.009 84.6)",
+          "oklch(82% 0.005 84.6)",
+          "oklch(95% 0.001 84.6)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Filet",
+        "canonical": "light-dark(#e4dfd5, #3b3731)",
+        "tonalRamp": [
+          "oklch(15% 0.002 84.6)",
+          "oklch(26% 0.006 84.6)",
+          "oklch(37% 0.010 84.6)",
+          "oklch(48% 0.014 84.6)",
+          "oklch(59% 0.015 84.6)",
+          "oklch(70% 0.011 84.6)",
+          "oklch(82% 0.007 84.6)",
+          "oklch(95% 0.002 84.6)"
+        ]
+      },
+      "border-strong": {
+        "role": "neutral",
+        "displayName": "Filet fort",
+        "canonical": "light-dark(#8c8477, #857d71)",
+        "tonalRamp": [
+          "oklch(15% 0.003 80.1)",
+          "oklch(26% 0.009 80.1)",
+          "oklch(37% 0.014 80.1)",
+          "oklch(48% 0.020 80.1)",
+          "oklch(59% 0.021 80.1)",
+          "oklch(70% 0.016 80.1)",
+          "oklch(82% 0.010 80.1)",
+          "oklch(95% 0.003 80.1)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Encre",
+        "canonical": "light-dark(#27231d, #f2eee7)",
+        "tonalRamp": [
+          "oklch(15% 0.001 78.1)",
+          "oklch(26% 0.005 78.1)",
+          "oklch(37% 0.008 78.1)",
+          "oklch(48% 0.012 78.1)",
+          "oklch(59% 0.012 78.1)",
+          "oklch(70% 0.009 78.1)",
+          "oklch(82% 0.006 78.1)",
+          "oklch(95% 0.001 78.1)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Encre douce",
+        "canonical": "light-dark(#504a40, #c9c2b7)",
+        "tonalRamp": [
+          "oklch(15% 0.002 80.6)",
+          "oklch(26% 0.007 80.6)",
+          "oklch(37% 0.012 80.6)",
+          "oklch(48% 0.017 80.6)",
+          "oklch(59% 0.018 80.6)",
+          "oklch(70% 0.014 80.6)",
+          "oklch(82% 0.008 80.6)",
+          "oklch(95% 0.002 80.6)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Encre discrète",
+        "canonical": "light-dark(#665f53, #aca497)",
+        "tonalRamp": [
+          "oklch(15% 0.002 81.3)",
+          "oklch(26% 0.008 81.3)",
+          "oklch(37% 0.014 81.3)",
+          "oklch(48% 0.020 81.3)",
+          "oklch(59% 0.021 81.3)",
+          "oklch(70% 0.015 81.3)",
+          "oklch(82% 0.009 81.3)",
+          "oklch(95% 0.002 81.3)"
+        ]
+      },
+      "ink-on-strong": {
+        "role": "neutral",
+        "displayName": "Encre sur plein",
+        "canonical": "light-dark(#ffffff, #17142e)",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(26% 0.000 89.9)",
+          "oklch(37% 0.000 89.9)",
+          "oklch(48% 0.000 89.9)",
+          "oklch(59% 0.000 89.9)",
+          "oklch(70% 0.000 89.9)",
+          "oklch(82% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Indigo de tri",
+        "canonical": "light-dark(#4c43d4, #b3b0ff)",
+        "tonalRamp": [
+          "oklch(15% 0.026 277.7)",
+          "oklch(26% 0.085 277.7)",
+          "oklch(37% 0.143 277.7)",
+          "oklch(48% 0.203 277.7)",
+          "oklch(59% 0.213 277.7)",
+          "oklch(70% 0.160 277.7)",
+          "oklch(82% 0.096 277.7)",
+          "oklch(95% 0.026 277.7)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Indigo survolé",
+        "canonical": "light-dark(#3a32b0, #cdcbff)",
+        "tonalRamp": [
+          "oklch(15% 0.023 277.0)",
+          "oklch(26% 0.076 277.0)",
+          "oklch(37% 0.128 277.0)",
+          "oklch(48% 0.181 277.0)",
+          "oklch(59% 0.191 277.0)",
+          "oklch(70% 0.143 277.0)",
+          "oklch(82% 0.086 277.0)",
+          "oklch(95% 0.023 277.0)"
+        ]
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "Encre indigo",
+        "canonical": "light-dark(#4239c0, #c1bfff)",
+        "tonalRamp": [
+          "oklch(15% 0.024 277.4)",
+          "oklch(26% 0.081 277.4)",
+          "oklch(37% 0.135 277.4)",
+          "oklch(48% 0.191 277.4)",
+          "oklch(59% 0.202 277.4)",
+          "oklch(70% 0.151 277.4)",
+          "oklch(82% 0.091 277.4)",
+          "oklch(95% 0.024 277.4)"
+        ]
+      },
+      "accent-tint": {
+        "role": "primary",
+        "displayName": "Voile indigo",
+        "canonical": "light-dark(#ecebfc, #2c2952)",
+        "tonalRamp": [
+          "oklch(15% 0.003 288.7)",
+          "oklch(26% 0.009 288.7)",
+          "oklch(37% 0.015 288.7)",
+          "oklch(48% 0.022 288.7)",
+          "oklch(59% 0.023 288.7)",
+          "oklch(70% 0.017 288.7)",
+          "oklch(82% 0.010 288.7)",
+          "oklch(95% 0.003 288.7)"
+        ]
+      },
+      "focus": {
+        "role": "secondary",
+        "displayName": "Indigo de focus",
+        "canonical": "light-dark(#4c43d4, #b3b0ff)",
+        "tonalRamp": [
+          "oklch(15% 0.026 277.7)",
+          "oklch(26% 0.085 277.7)",
+          "oklch(37% 0.143 277.7)",
+          "oklch(48% 0.203 277.7)",
+          "oklch(59% 0.213 277.7)",
+          "oklch(70% 0.160 277.7)",
+          "oklch(82% 0.096 277.7)",
+          "oklch(95% 0.026 277.7)"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Rouge d'alerte",
+        "canonical": "light-dark(#b42a1f, #ff9f93)",
+        "tonalRamp": [
+          "oklch(15% 0.021 29.3)",
+          "oklch(26% 0.070 29.3)",
+          "oklch(37% 0.118 29.3)",
+          "oklch(48% 0.167 29.3)",
+          "oklch(59% 0.176 29.3)",
+          "oklch(70% 0.132 29.3)",
+          "oklch(82% 0.079 29.3)",
+          "oklch(95% 0.021 29.3)"
+        ]
+      },
+      "danger-hover": {
+        "role": "tertiary",
+        "displayName": "Rouge survolé",
+        "canonical": "light-dark(#8e2018, #ffbcb3)",
+        "tonalRamp": [
+          "oklch(15% 0.018 29.0)",
+          "oklch(26% 0.059 29.0)",
+          "oklch(37% 0.098 29.0)",
+          "oklch(48% 0.140 29.0)",
+          "oklch(59% 0.147 29.0)",
+          "oklch(70% 0.110 29.0)",
+          "oklch(82% 0.066 29.0)",
+          "oklch(95% 0.018 29.0)"
+        ]
+      },
+      "danger-tint": {
+        "role": "tertiary",
+        "displayName": "Voile rouge",
+        "canonical": "light-dark(#fbe9e6, #45221d)",
+        "tonalRamp": [
+          "oklch(15% 0.002 28.9)",
+          "oklch(26% 0.008 28.9)",
+          "oklch(37% 0.013 28.9)",
+          "oklch(48% 0.019 28.9)",
+          "oklch(59% 0.020 28.9)",
+          "oklch(70% 0.015 28.9)",
+          "oklch(82% 0.009 28.9)",
+          "oklch(95% 0.002 28.9)"
+        ]
+      },
+      "success": {
+        "role": "tertiary",
+        "displayName": "Vert prêt",
+        "canonical": "light-dark(#1f6b3a, #8fd7a1)",
+        "tonalRamp": [
+          "oklch(15% 0.013 151.4)",
+          "oklch(26% 0.043 151.4)",
+          "oklch(37% 0.072 151.4)",
+          "oklch(48% 0.102 151.4)",
+          "oklch(59% 0.108 151.4)",
+          "oklch(70% 0.081 151.4)",
+          "oklch(82% 0.048 151.4)",
+          "oklch(95% 0.013 151.4)"
+        ]
+      },
+      "success-tint": {
+        "role": "tertiary",
+        "displayName": "Voile vert",
+        "canonical": "light-dark(#e2f2e6, #1c3625)",
+        "tonalRamp": [
+          "oklch(15% 0.003 153.5)",
+          "oklch(26% 0.009 153.5)",
+          "oklch(37% 0.016 153.5)",
+          "oklch(48% 0.022 153.5)",
+          "oklch(59% 0.023 153.5)",
+          "oklch(70% 0.017 153.5)",
+          "oklch(82% 0.010 153.5)",
+          "oklch(95% 0.003 153.5)"
+        ]
+      },
+      "selection": {
+        "role": "neutral",
+        "displayName": "Sélection de texte",
+        "canonical": "light-dark(#d9d6fa, #423d86)",
+        "tonalRamp": [
+          "oklch(15% 0.006 289.2)",
+          "oklch(26% 0.020 289.2)",
+          "oklch(37% 0.033 289.2)",
+          "oklch(48% 0.047 289.2)",
+          "oklch(59% 0.049 289.2)",
+          "oklch(70% 0.037 289.2)",
+          "oklch(82% 0.022 289.2)",
+          "oklch(95% 0.006 289.2)"
+        ]
+      },
+      "box-mustard-tint": {
+        "role": "box-hue",
+        "displayName": "Bac Moutarde (fond)",
+        "canonical": "light-dark(#fbefc9, #3d3317)",
+        "tonalRamp": [
+          "oklch(15% 0.006 92.6)",
+          "oklch(26% 0.020 92.6)",
+          "oklch(37% 0.034 92.6)",
+          "oklch(48% 0.049 92.6)",
+          "oklch(59% 0.051 92.6)",
+          "oklch(70% 0.038 92.6)",
+          "oklch(82% 0.023 92.6)",
+          "oklch(95% 0.006 92.6)"
+        ]
+      },
+      "box-mustard-ink": {
+        "role": "box-hue",
+        "displayName": "Bac Moutarde (encre)",
+        "canonical": "light-dark(#6b4e00, #f0d488)",
+        "tonalRamp": [
+          "oklch(15% 0.011 83.8)",
+          "oklch(26% 0.036 83.8)",
+          "oklch(37% 0.061 83.8)",
+          "oklch(48% 0.086 83.8)",
+          "oklch(59% 0.091 83.8)",
+          "oklch(70% 0.068 83.8)",
+          "oklch(82% 0.041 83.8)",
+          "oklch(95% 0.011 83.8)"
+        ]
+      },
+      "box-blue-tint": {
+        "role": "box-hue",
+        "displayName": "Bac Bleu (fond)",
+        "canonical": "light-dark(#e0edfb, #1c2f45)",
+        "tonalRamp": [
+          "oklch(15% 0.003 250.1)",
+          "oklch(26% 0.009 250.1)",
+          "oklch(37% 0.016 250.1)",
+          "oklch(48% 0.022 250.1)",
+          "oklch(59% 0.024 250.1)",
+          "oklch(70% 0.018 250.1)",
+          "oklch(82% 0.011 250.1)",
+          "oklch(95% 0.003 250.1)"
+        ]
+      },
+      "box-blue-ink": {
+        "role": "box-hue",
+        "displayName": "Bac Bleu (encre)",
+        "canonical": "light-dark(#1c4f86, #a9cdf5)",
+        "tonalRamp": [
+          "oklch(15% 0.013 253.1)",
+          "oklch(26% 0.042 253.1)",
+          "oklch(37% 0.071 253.1)",
+          "oklch(48% 0.101 253.1)",
+          "oklch(59% 0.106 253.1)",
+          "oklch(70% 0.080 253.1)",
+          "oklch(82% 0.048 253.1)",
+          "oklch(95% 0.013 253.1)"
+        ]
+      },
+      "box-green-tint": {
+        "role": "box-hue",
+        "displayName": "Bac Vert (fond)",
+        "canonical": "light-dark(#def3e3, #1c3526)",
+        "tonalRamp": [
+          "oklch(15% 0.004 152.9)",
+          "oklch(26% 0.012 152.9)",
+          "oklch(37% 0.021 152.9)",
+          "oklch(48% 0.029 152.9)",
+          "oklch(59% 0.031 152.9)",
+          "oklch(70% 0.023 152.9)",
+          "oklch(82% 0.014 152.9)",
+          "oklch(95% 0.004 152.9)"
+        ]
+      },
+      "box-green-ink": {
+        "role": "box-hue",
+        "displayName": "Bac Vert (encre)",
+        "canonical": "light-dark(#1f6238, #a5dfb3)",
+        "tonalRamp": [
+          "oklch(15% 0.012 152.4)",
+          "oklch(26% 0.038 152.4)",
+          "oklch(37% 0.064 152.4)",
+          "oklch(48% 0.091 152.4)",
+          "oklch(59% 0.096 152.4)",
+          "oklch(70% 0.072 152.4)",
+          "oklch(82% 0.043 152.4)",
+          "oklch(95% 0.012 152.4)"
+        ]
+      },
+      "box-brick-tint": {
+        "role": "box-hue",
+        "displayName": "Bac Brique (fond)",
+        "canonical": "light-dark(#fde5de, #42261f)",
+        "tonalRamp": [
+          "oklch(15% 0.003 36.9)",
+          "oklch(26% 0.011 36.9)",
+          "oklch(37% 0.019 36.9)",
+          "oklch(48% 0.027 36.9)",
+          "oklch(59% 0.028 36.9)",
+          "oklch(70% 0.021 36.9)",
+          "oklch(82% 0.013 36.9)",
+          "oklch(95% 0.003 36.9)"
+        ]
+      },
+      "box-brick-ink": {
+        "role": "box-hue",
+        "displayName": "Bac Brique (encre)",
+        "canonical": "light-dark(#8a3320, #f5b9a9)",
+        "tonalRamp": [
+          "oklch(15% 0.015 33.9)",
+          "oklch(26% 0.049 33.9)",
+          "oklch(37% 0.083 33.9)",
+          "oklch(48% 0.117 33.9)",
+          "oklch(59% 0.123 33.9)",
+          "oklch(70% 0.092 33.9)",
+          "oklch(82% 0.055 33.9)",
+          "oklch(95% 0.015 33.9)"
+        ]
+      },
+      "box-violet-tint": {
+        "role": "box-hue",
+        "displayName": "Bac Violet (fond)",
+        "canonical": "light-dark(#efe6fa, #312745)",
+        "tonalRamp": [
+          "oklch(15% 0.003 306.0)",
+          "oklch(26% 0.011 306.0)",
+          "oklch(37% 0.019 306.0)",
+          "oklch(48% 0.027 306.0)",
+          "oklch(59% 0.028 306.0)",
+          "oklch(70% 0.021 306.0)",
+          "oklch(82% 0.013 306.0)",
+          "oklch(95% 0.003 306.0)"
+        ]
+      },
+      "box-violet-ink": {
+        "role": "box-hue",
+        "displayName": "Bac Violet (encre)",
+        "canonical": "light-dark(#5a3a8c, #d1baf5)",
+        "tonalRamp": [
+          "oklch(15% 0.016 298.7)",
+          "oklch(26% 0.053 298.7)",
+          "oklch(37% 0.088 298.7)",
+          "oklch(48% 0.125 298.7)",
+          "oklch(59% 0.131 298.7)",
+          "oklch(70% 0.099 298.7)",
+          "oklch(82% 0.059 298.7)",
+          "oklch(95% 0.016 298.7)"
+        ]
+      },
+      "box-teal-tint": {
+        "role": "box-hue",
+        "displayName": "Bac Sarcelle (fond)",
+        "canonical": "light-dark(#daf2ef, #193634)",
+        "tonalRamp": [
+          "oklch(15% 0.003 187.7)",
+          "oklch(26% 0.010 187.7)",
+          "oklch(37% 0.017 187.7)",
+          "oklch(48% 0.024 187.7)",
+          "oklch(59% 0.025 187.7)",
+          "oklch(70% 0.019 187.7)",
+          "oklch(82% 0.011 187.7)",
+          "oklch(95% 0.003 187.7)"
+        ]
+      },
+      "box-teal-ink": {
+        "role": "box-hue",
+        "displayName": "Bac Sarcelle (encre)",
+        "canonical": "light-dark(#17605b, #9cdfd9)",
+        "tonalRamp": [
+          "oklch(15% 0.008 188.2)",
+          "oklch(26% 0.028 188.2)",
+          "oklch(37% 0.046 188.2)",
+          "oklch(48% 0.066 188.2)",
+          "oklch(59% 0.069 188.2)",
+          "oklch(70% 0.052 188.2)",
+          "oklch(82% 0.031 188.2)",
+          "oklch(95% 0.008 188.2)"
+        ]
+      },
+      "box-orange-tint": {
+        "role": "box-hue",
+        "displayName": "Bac Orange (fond)",
+        "canonical": "light-dark(#fde8d3, #402b17)",
+        "tonalRamp": [
+          "oklch(15% 0.004 67.4)",
+          "oklch(26% 0.014 67.4)",
+          "oklch(37% 0.024 67.4)",
+          "oklch(48% 0.034 67.4)",
+          "oklch(59% 0.036 67.4)",
+          "oklch(70% 0.027 67.4)",
+          "oklch(82% 0.016 67.4)",
+          "oklch(95% 0.004 67.4)"
+        ]
+      },
+      "box-orange-ink": {
+        "role": "box-hue",
+        "displayName": "Bac Orange (encre)",
+        "canonical": "light-dark(#8a4708, #f5c18c)",
+        "tonalRamp": [
+          "oklch(15% 0.014 55.2)",
+          "oklch(26% 0.045 55.2)",
+          "oklch(37% 0.076 55.2)",
+          "oklch(48% 0.107 55.2)",
+          "oklch(59% 0.113 55.2)",
+          "oklch(70% 0.085 55.2)",
+          "oklch(82% 0.051 55.2)",
+          "oklch(95% 0.014 55.2)"
+        ]
+      },
+      "box-rose-tint": {
+        "role": "box-hue",
+        "displayName": "Bac Rose (fond)",
+        "canonical": "light-dark(#fbe3ec, #40222f)",
+        "tonalRamp": [
+          "oklch(15% 0.003 352.9)",
+          "oklch(26% 0.011 352.9)",
+          "oklch(37% 0.019 352.9)",
+          "oklch(48% 0.027 352.9)",
+          "oklch(59% 0.029 352.9)",
+          "oklch(70% 0.022 352.9)",
+          "oklch(82% 0.013 352.9)",
+          "oklch(95% 0.003 352.9)"
+        ]
+      },
+      "box-rose-ink": {
+        "role": "box-hue",
+        "displayName": "Bac Rose (encre)",
+        "canonical": "light-dark(#8a2c55, #f5b3cd)",
+        "tonalRamp": [
+          "oklch(15% 0.016 357.1)",
+          "oklch(26% 0.053 357.1)",
+          "oklch(37% 0.089 357.1)",
+          "oklch(48% 0.127 357.1)",
+          "oklch(59% 0.133 357.1)",
+          "oklch(70% 0.100 357.1)",
+          "oklch(82% 0.060 357.1)",
+          "oklch(95% 0.016 357.1)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Titre de l'app dans l'en-tête."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Titres de modale."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Titres de colonne avec compteur."
+      },
+      "card-title": {
+        "displayName": "Titre de carte",
+        "purpose": "Nom de boîte, nom de dossier."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texte courant, 60ch max pour les descriptions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Boutons, libellés de champ."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Étiquettes, compteurs, aides, titres de groupe."
+      },
+      "micro": {
+        "displayName": "Micro",
+        "purpose": "Statuts et badges."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-raised",
+        "value": "0 1px 2px light-dark(rgb(74 58 30 / 0.08), rgb(0 0 0 / 0.3))",
+        "purpose": "Cartes de boîte et d'emplacement au repos."
+      },
+      {
+        "name": "shadow-overlay",
+        "value": "0 12px 32px light-dark(rgb(74 58 30 / 0.18), rgb(0 0 0 / 0.55)), 0 2px 6px light-dark(rgb(74 58 30 / 0.08), rgb(0 0 0 / 0.3))",
+        "purpose": "Modales et notifications."
+      },
+      {
+        "name": "backdrop",
+        "value": "light-dark(rgb(39 35 29 / 0.45), rgb(0 0 0 / 0.62))",
+        "purpose": "Fond ::backdrop des modales."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrées de modale et de notification, glissement de l'interrupteur."
+      },
+      {
+        "name": "state-fast",
+        "value": "120ms ease",
+        "purpose": "Fond, bordure et couleur des boutons, champs et puces."
+      },
+      {
+        "name": "modal-enter",
+        "value": "opacity 180ms, translate 8px 240ms var(--ease-out), @starting-style",
+        "purpose": "Ouverture des modales."
+      },
+      {
+        "name": "toast-enter",
+        "value": "opacity 200ms, translate 12px 320ms var(--ease-out), @starting-style",
+        "purpose": "Arrivée des notifications."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Toutes durées réduites sous prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "two-columns",
+        "value": "1200px"
+      },
+      {
+        "name": "one-column",
+        "value": "768px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton primaire",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "L'unique action pleine d'une zone : Ranger, Créer, Ajouter.",
+      "html": "<button class=\"ds-btn ds-btn-primary\" type=\"button\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 13v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5\"/><path d=\"M12 3v11M8 10l4 4 4-4\"/></svg>Ranger</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:34px;padding:6px 14px;border:1px solid transparent;border-radius:var(--radius-sm,6px);font:inherit;font-size:.875rem;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color 120ms ease,border-color 120ms ease,color 120ms ease}.ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.ds-btn-primary{background:var(--primary);color:var(--ink-on-strong)}.ds-btn-primary:hover{background:var(--primary-hover)}"
+    },
+    {
+      "name": "Bouton secondaire",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Seconde action d'une zone : Annuler, Annuler le rangement, Choisir un dossier.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\" type=\"button\">Annuler le rangement</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:34px;padding:6px 14px;border:1px solid transparent;border-radius:var(--radius-sm,6px);font:inherit;font-size:.875rem;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color 120ms ease,border-color 120ms ease,color 120ms ease}.ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.ds-btn-secondary{background:var(--surface);border-color:var(--border-strong);color:var(--ink)}.ds-btn-secondary:hover{background:var(--surface-hover)}"
+    },
+    {
+      "name": "Bouton danger",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Confirmation destructive dans confirmAction uniquement.",
+      "html": "<button class=\"ds-btn ds-btn-danger\" type=\"button\">Supprimer</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:34px;padding:6px 14px;border:1px solid transparent;border-radius:var(--radius-sm,6px);font:inherit;font-size:.875rem;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color 120ms ease,border-color 120ms ease,color 120ms ease}.ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.ds-btn-danger{background:var(--danger);color:var(--ink-on-strong)}.ds-btn-danger:hover{background:var(--danger-hover)}"
+    },
+    {
+      "name": "Bouton fantôme danger",
+      "kind": "button",
+      "refersTo": "button-ghost-danger",
+      "description": "Actions de la Zone sensible.",
+      "html": "<button class=\"ds-btn ds-btn-ghost-danger\" type=\"button\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6\"/></svg>Supprimer tous les emplacements</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:34px;padding:6px 14px;border:1px solid transparent;border-radius:var(--radius-sm,6px);font:inherit;font-size:.875rem;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color 120ms ease,border-color 120ms ease,color 120ms ease}.ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.ds-btn-ghost-danger{background:transparent;color:var(--danger);font-weight:500}.ds-btn-ghost-danger:hover{background:var(--danger-tint)}"
+    },
+    {
+      "name": "Champ de recherche",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Champ texte avec loupe ; bordure filet fort, focus indigo, erreur via :user-invalid.",
+      "html": "<label class=\"ds-search\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><input class=\"ds-input\" type=\"search\" placeholder=\"Rechercher une boîte\" aria-label=\"Rechercher une boîte\"></label>",
+      "css": ".ds-search{position:relative;display:block;width:280px}.ds-search svg{position:absolute;left:10px;top:50%;translate:0 -50%;color:var(--ink-muted);pointer-events:none}.ds-input{width:100%;min-height:36px;padding:7px 12px 7px 36px;border:1px solid var(--border-strong);border-radius:var(--radius-sm,6px);background:var(--surface);color:var(--ink);font:inherit;font-size:.9375rem;transition:border-color 120ms ease}.ds-input::placeholder{color:var(--ink-muted);opacity:1}.ds-input:hover{border-color:var(--ink-muted)}.ds-input:focus-visible{outline:2px solid var(--focus);outline-offset:0;border-color:var(--focus)}.ds-input:user-invalid{border-color:var(--danger)}"
+    },
+    {
+      "name": "Carte de boîte",
+      "kind": "card",
+      "refersTo": "folder-card",
+      "description": "Bac de tri : pastille et étiquettes portent la teinte de la boîte (ici hue-1, bleu).",
+      "html": "<div class=\"ds-folder-card\"><div class=\"ds-folder-head\"><span class=\"ds-swatch\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8 12 3 3 8v8l9 5 9-5z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/></svg></span><strong>Images</strong></div><div class=\"ds-tags\"><span class=\"ds-tag\">.jpg</span><span class=\"ds-tag\">.png</span><span class=\"ds-tag\">.webp</span><span class=\"ds-tag ds-tag-more\">+2</span></div></div>",
+      "css": ".ds-folder-card{--box-tint:light-dark(#e0edfb,#1c2f45);--box-ink:light-dark(#1c4f86,#a9cdf5);display:flex;flex-direction:column;gap:12px;width:220px;padding:12px;border:1px solid var(--border);border-radius:var(--radius,10px);background:var(--surface);color:var(--ink);box-shadow:var(--shadow-raised)}.ds-folder-head{display:flex;align-items:center;gap:12px;font-size:.9375rem;font-weight:650}.ds-swatch{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--radius-sm,6px);background:var(--box-tint);color:var(--box-ink)}.ds-tags{display:flex;flex-wrap:wrap;gap:6px}.ds-tag{padding:1px 8px;border-radius:999px;background:var(--box-tint);color:var(--box-ink);font-size:.8125rem;font-weight:600;font-variant-numeric:tabular-nums}.ds-tag-more{background:transparent;color:var(--ink-muted);box-shadow:inset 0 0 0 1px var(--border)}"
+    },
+    {
+      "name": "Statut d'emplacement",
+      "kind": "chip",
+      "refersTo": "status-active",
+      "description": "Pilule micro : Prêt, en cours, Erreur.",
+      "html": "<span class=\"ds-status ds-status-ok\">Prêt</span> <span class=\"ds-status ds-status-busy\">Rangement en cours…</span> <span class=\"ds-status ds-status-err\">Erreur</span>",
+      "css": ".ds-status{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.75rem;font-weight:650;white-space:nowrap}.ds-status-ok{background:var(--success-tint);color:var(--success)}.ds-status-busy{background:var(--accent-tint);color:var(--accent-ink)}.ds-status-err{background:var(--danger-tint);color:var(--danger)}"
+    },
+    {
+      "name": "Interrupteur",
+      "kind": "custom",
+      "refersTo": "switch",
+      "description": "Case native en appearance:none ; activée en indigo plein.",
+      "html": "<label class=\"ds-toggle\"><input class=\"ds-switch\" type=\"checkbox\" checked>Ranger au démarrage du PC</label>",
+      "css": ".ds-toggle{display:inline-flex;align-items:center;gap:8px;color:var(--ink-soft);font-size:.875rem;cursor:pointer}.ds-switch{appearance:none;position:relative;width:34px;height:20px;margin:0;border:1px solid var(--border-strong);border-radius:999px;background:var(--surface);cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease}.ds-switch::before{content:\"\";position:absolute;top:3px;left:3px;width:12px;height:12px;border-radius:999px;background:var(--ink-muted);transition:translate 200ms var(--ease-out),background-color 150ms ease}.ds-switch:checked{background:var(--primary);border-color:var(--primary)}.ds-switch:checked::before{translate:14px 0;background:var(--ink-on-strong)}.ds-switch:focus-visible{outline:2px solid var(--focus);outline-offset:2px}"
+    },
+    {
+      "name": "Confirmation",
+      "kind": "custom",
+      "refersTo": "modal-narrow",
+      "description": "Modale étroite de confirmAction : Annuler en focus initial, confirmation danger si destructive.",
+      "html": "<div class=\"ds-modal\"><div class=\"ds-modal-head\">Supprimer cette boîte ?</div><p class=\"ds-modal-msg\">Les fichiers déjà rangés restent à leur place.</p><div class=\"ds-modal-actions\"><button class=\"ds-btn ds-btn-secondary\" type=\"button\">Annuler</button><button class=\"ds-btn ds-btn-danger\" type=\"button\">Supprimer</button></div></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:34px;padding:6px 14px;border:1px solid transparent;border-radius:var(--radius-sm,6px);font:inherit;font-size:.875rem;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color 120ms ease,border-color 120ms ease,color 120ms ease}.ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}.ds-btn-secondary{background:var(--surface);border-color:var(--border-strong);color:var(--ink)}.ds-btn-secondary:hover{background:var(--surface-hover)}.ds-btn-danger{background:var(--danger);color:var(--ink-on-strong)}.ds-btn-danger:hover{background:var(--danger-hover)}.ds-modal{width:min(440px,100%);border:1px solid var(--border);border-radius:var(--radius-lg,14px);background:var(--surface);color:var(--ink);box-shadow:var(--shadow-overlay);overflow:hidden}.ds-modal-head{padding:16px 24px;border-bottom:1px solid var(--border);font-family:var(--font-display);font-size:1.125rem;font-weight:650}.ds-modal-msg{margin:0;padding:16px 24px 24px;color:var(--ink-soft)}.ds-modal-actions{display:flex;justify-content:flex-end;gap:8px;padding:12px 24px;border-top:1px solid var(--border);background:var(--surface-sunken)}"
+    },
+    {
+      "name": "Notification",
+      "kind": "custom",
+      "refersTo": "notification",
+      "description": "Carte flottante de la pile en bas à droite ; role status ou alert.",
+      "html": "<div class=\"ds-note\" role=\"status\"><span class=\"ds-note-icon\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m8 12 3 3 5-6\"/></svg></span><span class=\"ds-note-msg\">Rangement au démarrage activé</span><button class=\"ds-note-close\" type=\"button\" aria-label=\"Fermer\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg></button></div>",
+      "css": ".ds-note{display:flex;align-items:flex-start;gap:12px;width:min(400px,100%);padding:12px 12px 12px 16px;border:1px solid var(--border);border-radius:var(--radius,10px);background:var(--surface);color:var(--ink);box-shadow:var(--shadow-overlay)}.ds-note-icon{color:var(--success)}.ds-note-msg{flex:1;padding-top:1px;font-size:.875rem}.ds-note-close{display:grid;place-items:center;width:28px;height:28px;border:none;border-radius:var(--radius-sm,6px);background:transparent;color:var(--ink-soft);cursor:pointer}.ds-note-close:hover{background:var(--surface-hover);color:var(--ink)}.ds-note-close:focus-visible{outline:2px solid var(--focus);outline-offset:2px}"
+    },
+    {
+      "name": "Bandeau de pause",
+      "kind": "custom",
+      "refersTo": "pause-banner",
+      "description": "Au-dessus des emplacements quand les rangements automatiques sont en pause ; voile et encre d'accent, bouton secondaire Reprendre.",
+      "html": "<div class=\"ds-pause\" role=\"status\"><span>Rangements automatiques en pause jusqu'à 13:09. Le bouton Ranger fonctionne toujours.</span><button class=\"ds-pause-btn\" type=\"button\">Reprendre</button></div>",
+      "css": ".ds-pause{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:var(--radius-sm,6px);background:var(--accent-tint);color:var(--accent-ink);font-size:.875rem}.ds-pause>span{flex:1;min-width:0}.ds-pause-btn{min-height:30px;padding:3px 10px;border:1px solid var(--border-strong);border-radius:var(--radius-sm,6px);background:var(--surface);color:var(--ink);font:600 .8125rem/1.2 inherit;cursor:pointer}"
+    },
+    {
+      "name": "Progression du rangement",
+      "kind": "custom",
+      "refersTo": "instance-card__progress",
+      "description": "Sur la carte d'emplacement pendant un rangement d'au moins 500 éléments : progress natif, compteur en chiffres tabulaires, bouton Arrêter.",
+      "html": "<div class=\"ds-progress\"><progress value=\"200\" max=\"5000\" aria-label=\"Progression du rangement\"></progress><span class=\"ds-progress-text\">200 / 5000 éléments examinés</span><button class=\"ds-progress-btn\" type=\"button\">Arrêter</button></div>",
+      "css": ".ds-progress{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}.ds-progress progress{flex:1 1 160px;min-width:120px;accent-color:var(--primary)}.ds-progress-text{color:var(--ink-soft);font-size:.8125rem;font-variant-numeric:tabular-nums}.ds-progress-btn{min-height:30px;padding:3px 10px;border:1px solid var(--border-strong);border-radius:var(--radius-sm,6px);background:var(--surface);color:var(--ink);font:600 .8125rem/1.2 inherit;cursor:pointer}"
+    },
+    {
+      "name": "Ligne du journal",
+      "kind": "custom",
+      "refersTo": "journal-item",
+      "description": "Une entrée de « Où est passé mon fichier ? » : nom, destination et date en aide, actions icône (ouvrir le dossier, remettre à sa place).",
+      "html": "<div class=\"ds-journal\"><div class=\"ds-journal-body\"><div class=\"ds-journal-name\">facture.pdf</div><div class=\"ds-journal-help\">Rangé dans Documents, le 11 décembre à 12:09</div></div><button class=\"ds-journal-btn\" type=\"button\">Remettre à sa place</button></div>",
+      "css": ".ds-journal{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--border)}.ds-journal-body{flex:1;min-width:0}.ds-journal-name{font-size:.9375rem;font-weight:600;color:var(--ink)}.ds-journal-help{color:var(--ink-muted);font-size:.8125rem}.ds-journal-btn{min-height:30px;padding:3px 10px;border:1px solid var(--border-strong);border-radius:var(--radius-sm,6px);background:var(--surface);color:var(--ink);font:600 .8125rem/1.2 inherit;cursor:pointer}"
+    }
+  ],
+  "narrative": {
+    "northStar": "L'établi de tri",
+    "overview": "Un plan de travail chaleureux, posé sur un papier crème le jour et un brun nuit le soir. Chaque boîte de rangement est un bac reconnaissable à sa teinte pastel ; un indigo de marque désigne l'action à faire, la sélection et le focus ; tout le reste est en encre brun-noir sur neutres chauds. Une seule action pleine par zone dit quoi faire : Ranger.\n\nSurface de type Operate : outil quotidien pour grand public Windows, peu technique. La densité est moyenne, la police est celle du système (Segoe UI Variable), les contrôles ressemblent à ce que Windows 11 fait déjà. L'expression passe par la palette de bacs, les icônes au trait et la hiérarchie, jamais par des effets. L'app range, elle ne réclame pas l'attention.\n\nLe thème suit Windows par défaut. Chaque couleur est une paire `light-dark()` ; le mode sombre n'est pas une variante dérivée mais une seconde moitié de chaque token, contrôlée au même endroit.",
+    "keyCharacteristics": [
+      "Trois colonnes tenues dans la fenêtre : boîtes, emplacements, actions rapides.",
+      "Huit teintes de bacs (`.hue-0` à `.hue-7`), attribuées par identifiant de boîte, portées uniquement par la pastille et les étiquettes d'extension.",
+      "Bouton plein indigo réservé à l'action principale ; rouge confiné aux actions destructives.",
+      "Icônes SVG au trait 1.75 depuis un sprite unique, jamais d'emoji.",
+      "Tutoiement, phrases courtes, casse de phrase partout."
+    ],
+    "rules": [
+      {
+        "name": "La règle de l'accent unique",
+        "body": "L'indigo est la seule couleur vive hors états. Une seule action pleine par carte ou par modale (Ranger, Créer, Ajouter, confirmer). Tout le reste est secondaire bordé ou fantôme.",
+        "section": "colors"
+      },
+      {
+        "name": "La règle des bacs",
+        "body": "Les huit teintes appartiennent aux boîtes. Elles colorent `.box-swatch` et `.extension-tag` à l'intérieur d'un élément `.hue-N`, jamais un bouton, un statut ou un titre.",
+        "section": "colors"
+      },
+      {
+        "name": "La règle du rouge confiné",
+        "body": "`--danger` n'apparaît que sur une action destructive, la Zone sensible, le statut Erreur et les messages d'erreur. Le bouton plein `.btn-danger` n'existe que dans une confirmation destructive.",
+        "section": "colors"
+      },
+      {
+        "name": "La règle de la paire",
+        "body": "Toute couleur est déclarée en `light-dark(clair, sombre)` dans `:root` ou dans une classe `.hue-N`. Pas de `@media (prefers-color-scheme)` pour les couleurs, pas de hex en dur dans un composant.",
+        "section": "colors"
+      },
+      {
+        "name": "La règle sans opacité",
+        "body": "Un état désactivé change de couleurs, il ne baisse pas l'opacité : son texte reste à 4.5:1.",
+        "section": "colors"
+      },
+      {
+        "name": "La règle sans capitales",
+        "body": "Aucun `text-transform`, aucun interlettrage élargi. Les titres de groupe (« Tous les emplacements », « Réglages », « Zone sensible ») sont en casse de phrase et en encre discrète.",
+        "section": "typography"
+      },
+      {
+        "name": "La règle des chemins",
+        "body": "Les chemins de fichiers portent `.path-text` : coupure `overflow-wrap: anywhere` et chiffres tabulaires, jamais tronqués par des points de suspension.",
+        "section": "typography"
+      },
+      {
+        "name": "La règle des deux hauteurs",
+        "body": "Une surface est posée ou flottante. Pas d'ombre au survol, pas d'ombre décalée, pas de flou d'arrière-plan.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do déclarer toute nouvelle couleur en `light-dark(clair, sombre)` et vérifier 4.5:1 pour le texte, 3:1 pour les bords de contrôle, dans les deux thèmes.",
+      "Do donner à chaque nouvelle boîte affichée une classe `.hue-N` et laisser pastille et étiquettes hériter de `--box-tint` / `--box-ink`.",
+      "Do garder une seule action pleine par carte ou modale ; la seconde action est `.btn-secondary`.",
+      "Do passer toute action irréversible par `confirmAction`, avec `danger: true` et un libellé de verbe explicite.",
+      "Do utiliser `<dialog>` + `showModal()` pour toute fenêtre bloquante, avec titre relié par `aria-labelledby`.",
+      "Do tirer toute icône du sprite (`<use href=\"#i-...\">`), `aria-hidden=\"true\"`, trait 1.75.",
+      "Do écrire en tutoiement, phrases courtes, casse de phrase."
+    ],
+    "donts": [
+      "Don't utiliser d'emoji, ni dans les titres, ni dans les boutons, ni dans les messages.",
+      "Don't appliquer une teinte de bac à un bouton, un statut ou un titre.",
+      "Don't utiliser `--danger` hors action destructive ou erreur.",
+      "Don't ajouter une troisième ombre, une ombre décalée ou un effet de verre.",
+      "Don't mettre de libellé en capitales ni d'interlettrage élargi.",
+      "Don't utiliser `--border` comme seule limite d'un contrôle interactif : il est à 1.33:1 en clair, 1.38:1 en sombre.",
+      "Don't mettre de style ou de script inline : la CSP les bloque."
+    ]
+  }
+}
